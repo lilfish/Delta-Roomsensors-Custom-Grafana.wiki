@@ -11,4 +11,5 @@ The front-end used is called Grafana. The official website can be found [here](h
 
 * [Front-end style guide](front-end-style-guide)
 * [Deployment guide](deployment-guide)
+* [Making changes](making-changes)
 * [End product](end-product)
